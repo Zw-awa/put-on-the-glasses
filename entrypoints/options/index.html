@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="manifest.open_in_tab" content="true" />
+    <title>真话眼镜 · 设置</title>
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="page-width header-inner">
+        <img src="/icon/48.png" width="44" height="44" alt="" />
+        <div>
+          <h1>真话眼镜</h1>
+          <p>规则与设置</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-width">
+      <section>
+        <div class="section-heading">
+          <h2>默认模式</h2>
+        </div>
+        <div id="mode-control" class="segmented mode-control">
+          <label><input type="radio" name="mode" value="plain" />人话</label>
+          <label><input type="radio" name="mode" value="mirror" />对称</label>
+          <label><input type="radio" name="mode" value="satire" />发疯</label>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>内置翻译</h2>
+          <span id="builtin-count"></span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">网页原文</th>
+                <th scope="col">当前翻译</th>
+              </tr>
+            </thead>
+            <tbody id="builtin-list"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>自定义翻译</h2>
+          <span id="custom-count"></span>
+        </div>
+        <form id="custom-form" class="inline-form">
+          <label>
+            <span>网页原文</span>
+            <input id="custom-source" maxlength="80" required />
+          </label>
+          <span class="form-arrow" aria-hidden="true">→</span>
+          <label>
+            <span>替换为</span>
+            <input id="custom-replacement" maxlength="160" />
+          </label>
+          <button class="primary-button" type="submit">添加</button>
+        </form>
+        <div id="custom-list" class="rule-list"></div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>停用的网站</h2>
+          <span id="site-count"></span>
+        </div>
+        <form id="site-form" class="site-form">
+          <label>
+            <span>域名</span>
+            <input id="site-hostname" placeholder="example.com" required />
+          </label>
+          <button class="primary-button" type="submit">添加</button>
+        </form>
+        <div id="site-list" class="site-list"></div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>规则数据</h2>
+        </div>
+        <div class="actions">
+          <button id="export-settings" class="text-button" type="button">导出 JSON</button>
+          <button id="import-settings" class="text-button" type="button">导入 JSON</button>
+          <button id="reset-settings" class="text-button danger" type="button">恢复默认</button>
+          <input id="import-file" type="file" accept="application/json,.json" hidden />
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

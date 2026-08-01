@@ -1,0 +1,9 @@
+node_modules/
+.wxt/
+.output/
+coverage/
+dist/
+*.zip
+.env.local
+.DS_Store
+Thumbs.db

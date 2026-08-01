@@ -1,0 +1,33 @@
+{
+  "name": "put-on-the-glasses",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "把诱导式网页文案翻译成准确、对称、可理解的人话。",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "zip": "wxt zip",
+    "zip:edge": "wxt zip -b edge",
+    "compile": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node scripts/verify-extension.mjs",
+    "check": "npm run compile && npm run test && npm run build && npm run build:edge",
+    "postinstall": "wxt prepare"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@vitest/coverage-v8": "^4.1.6",
+    "happy-dom": "^20.0.10",
+    "typescript": "^5.9.3",
+    "vite": "^8.1.5",
+    "vitest": "^4.1.5",
+    "wxt": "^0.21.2"
+  },
+  "license": "MIT"
+}

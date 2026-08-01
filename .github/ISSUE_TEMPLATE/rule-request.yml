@@ -1,0 +1,37 @@
+name: 规则提议
+description: 提议一条新的诱导式文案翻译
+title: "[Rule] "
+labels:
+  - rule
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 网页原文
+    validations:
+      required: true
+  - type: input
+    id: plain
+    attributes:
+      label: 人话模式
+    validations:
+      required: true
+  - type: input
+    id: mirror
+    attributes:
+      label: 对称模式
+    validations:
+      required: true
+  - type: input
+    id: satire
+    attributes:
+      label: 发疯模式
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 出现场景
+      description: 请勿上传包含账户或个人信息的截图。
+    validations:
+      required: true
