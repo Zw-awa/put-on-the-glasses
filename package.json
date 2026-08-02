@@ -21,6 +21,8 @@
     "node": ">=20.19.0"
   },
   "devDependencies": {
+    "@emnapi/core": "^2.0.0-alpha.3",
+    "@emnapi/runtime": "^2.0.0-alpha.3",
     "@playwright/test": "^1.62.1",
     "@vitest/coverage-v8": "^4.1.6",
     "happy-dom": "^20.0.10",
